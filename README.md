@@ -1,16 +1,22 @@
-## Hi there 👋
+# Rodrigo Montano
 
-<!--
-**Jasenovec/Jasenovec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Mobile Developer** enfocado en **Flutter (Dart)**.  
+Actualmente fortaleciendo arquitectura, consumo de APIs REST y buenas prácticas; en paralelo, aprendiendo **Android con Kotlin**.
 
-Here are some ideas to get you started:
+## Proyectos destacados
+- **App de Asistencias Escolar (Flutter)** — registro y modificación de asistencias por grado/sección/fecha  
+  Repo: https://github.com/Jasenovec/Aplicativo-de-Asistencias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Backend Asistencias (Express + MySQL)** — API REST (JWT, RBAC) para la app móvil  
+  Repo: https://github.com/Jasenovec/BackendAsistencia
+
+## Stack principal (Mobile)
+- Flutter (Dart), Provider, Riverpod, Drift
+- Integración con APIs REST (Dio), manejo de sesión (JWT + Secure Storage)
+- UI y navegación por pantallas
+
+## Aprendiendo actualmente
+- Android (Kotlin) — fundamentos, arquitectura y patrones modernos
+
+## Contacto
+- LinkedIn: https://www.linkedin.com/in/rodrigo-montano-morales/
